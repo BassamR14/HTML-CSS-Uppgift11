@@ -1,0 +1,67 @@
+@import "variables";
+@import "mixins";
+
+.small-classroom {
+  @include small-size;
+  background-color: $classroom-color;
+  box-sizing: border-box;
+  @include flex(column, space-around, stretch);
+
+  &:hover {
+    background-color: $smallcolorhover;
+  }
+}
+
+.medium-clasroom {
+  @include medium-size;
+  background-color: $classroom-color;
+  box-sizing: border-box;
+  @include flex(column, space-around, stretch);
+
+  &:hover {
+    background-color: $mediumcolorhover;
+  }
+}
+
+.large-classroom {
+  @include large-size;
+  background-color: $classroom-color;
+  box-sizing: border-box;
+  @include flex(column, space-around, stretch);
+
+  &:hover {
+    background-color: $largecolorhover;
+  }
+}
+
+.school-container {
+  @include flex(column, center, center);
+  gap: 20px;
+}
+
+.north {
+  @include flex(row, center, center);
+  gap: 10px;
+}
+
+.south {
+  @include flex(row, center, center);
+  gap: 20px;
+}
+
+.student-desk {
+  @include s-desk;
+  background-color: black;
+}
+
+.teacher-desk1 {
+  @include t-desk;
+}
+
+.container1 {
+  @include flex(row, center, center);
+}
+
+.container2 {
+  @include flex(row, space-around, center);
+}

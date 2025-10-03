@@ -1,0 +1,34 @@
+@mixin small-size() {
+  width: 300px;
+  height: 300px;
+  border: 2px solid black;
+}
+
+@mixin medium-size() {
+  width: 600px;
+  height: 300px;
+  border: 2px solid black;
+}
+
+@mixin large-size() {
+  width: 600px;
+  height: 500px;
+  border: 2px solid black;
+}
+
+@mixin flex($direction, $content, $align) {
+  display: flex;
+  flex-direction: $direction;
+  justify-content: $content;
+  align-items: $align;
+}
+
+@mixin s-desk() {
+  width: 60px;
+  height: 60px;
+}
+@mixin t-desk() {
+  width: 100px;
+  height: 60px;
+  background-color: purple;
+}
